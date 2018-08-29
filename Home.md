@@ -1,4 +1,5 @@
 Todo:
+* Calendar crash in month 'November 2018'
 * Update the time during the app is running (gray lessons)
 * Mute mobile phone during school
 * Save free lessons
