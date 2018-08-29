@@ -1,4 +1,5 @@
 Todo:
+* Sometimes you have to hit the arrow  three times to switch to the next lesson
 * Update the time during the app is running (gray lessons)
 * Mute mobile phone during school
 * Save free lessons
