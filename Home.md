@@ -11,5 +11,5 @@ Todo:
 * Complete the website
 
 Futur features:
-* Mute mobile phone during school
+* ~~Mute mobile phone during school~~
 * (Add locker function (S3))
