@@ -1,6 +1,6 @@
 Todo:
 * Sometimes you have to hit the arrow  three times to switch to the next lesson
-* ~~Update the time during the app is running (gray lessons)~~
+* Fix Updating the time during the app is running (gray lessons)
 * Mute mobile phone during school
 * Save free lessons
 * Tandems should get notifications for French and Latin
