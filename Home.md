@@ -1,4 +1,5 @@
 Todo:
+* Allow the user only switching the class when a ethernat connection is active
 * ~~Reload the vp when the vp settings changed~~
 * ~~When the subject switches the new subject do not have changes~~
 * ~~When the subject switch the vp is still old~~
