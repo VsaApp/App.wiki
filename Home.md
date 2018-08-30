@@ -1,4 +1,5 @@
 Todo:
+* Fix loading screen not starting app
 * Allow the user only switching the grade when a internet connection is active
 * ~~Reload the vp when the vp settings changed~~
 * ~~When the subject switches the new subject do not have changes~~
