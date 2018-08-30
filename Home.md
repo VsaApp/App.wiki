@@ -2,7 +2,7 @@ Todo:
 * ~~Reload the vp when the vp settings changed~~
 * ~~When the subject switches the new subject do not have changes~~
 * ~~When the subject switch the vp is still old~~
-* Sometimes you have to hit the arrow  three times to switch to the next lesson
+* ~~Sometimes you have to hit the arrow  three times to switch to the next lesson~~
 * ~~Fix Updating the time during the app is running (gray lessons)~~
 * ~~Save free lessons~~
 * Tandems should get notifications for French and Latin
