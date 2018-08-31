@@ -1,4 +1,5 @@
 Todo:
+* After friday evening all days have to be in future
 * ~~Fix loading screen not starting app~~
 * ~~Allow the user only switching the grade when a internet connection is active~~
 * ~~Reload the vp when the vp settings changed~~
