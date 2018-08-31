@@ -15,3 +15,4 @@ Todo:
 Futur features:
 * ~~Mute mobile phone during school~~
 * (Add locker function (S3))
+* Show notifcations for dates (periodically)
