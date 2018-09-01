@@ -1,4 +1,5 @@
 Todo:
+* Add widgets vor vp and sp
 * If the app is open and you get a vp notification and click on it the app doesn't change to the vp tab.
 * ~~After friday evening all days have to be in future~~
 * ~~Fix loading screen not starting app~~
