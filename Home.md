@@ -1,5 +1,5 @@
 Todo:
-* Add widgets vor vp and sp
+* Show a notification if the user got no vp
 * If the app is open and you get a vp notification and click on it the app doesn't change to the vp tab.
 * ~~After friday evening all days have to be in future~~
 * ~~Fix loading screen not starting app~~
@@ -16,5 +16,5 @@ Todo:
 
 Futur features:
 * ~~Mute mobile phone during school~~
-* (Add locker function (S3))
+* Add widgets vor vp and sp
 * Show notifcations for dates (periodically)
