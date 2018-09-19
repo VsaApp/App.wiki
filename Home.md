@@ -1,4 +1,6 @@
 Todo:
+* Fix when changing grade it doesn't happen
+* Show AGs in a sp style
 * ~~Lock subject changes~~
 * ~~Show a notification if the user got no vp~~
 * ~~If the app is open and you get a vp notification and click on it the app doesn't change to the vp tab.~~
@@ -18,4 +20,5 @@ Todo:
 Futur features:
 * ~~Mute mobile phone during school~~
 * Add widgets vor vp and sp
-* Show notifcations for dates (periodically)
+* Show notification for dates / Show notification with day summary
+* Tutors (sp, vp, rooms)
