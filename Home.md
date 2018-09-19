@@ -21,4 +21,4 @@ Futur features:
 * ~~Mute mobile phone during school~~
 * Add widgets vor vp and sp
 * Show notification for dates / Show notification with day summary
-* Tutors (sp, vp, rooms)
+* Reverse calculate everything (sp/vp for teachers, rooms)
