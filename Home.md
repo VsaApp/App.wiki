@@ -5,7 +5,7 @@ Todo:
 * Fix when changing grade it doesn't happen
 * Show AGs in a sp style
 * Show documents in a folder (expand/collapse) style
-* Show the current day on the calendar
+* ~~Show the current day on the calendar~~
 * ~~Lock subject changes~~
 * ~~Show a notification if the user got no vp~~
 * ~~If the app is open and you get a vp notification and click on it the app doesn't change to the vp tab.~~
