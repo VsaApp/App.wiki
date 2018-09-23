@@ -1,4 +1,7 @@
 Todo:
+* When showing the vp for all markup yours
+* Show a network status (online - offline - bad connection)
+* Set a timeout for HTTP requests
 * Fix when changing grade it doesn't happen
 * Show AGs in a sp style
 * Show documents in a folder (expand/collapse) style
