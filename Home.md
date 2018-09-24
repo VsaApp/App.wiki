@@ -1,5 +1,5 @@
 Todo:
-* Delete free lessons at the end in the not changing mode
+* ~~Delete free lessons at the end in the not changing mode~~
 * Make it possible to reselect choir
 * The height of a calendar cell is sometimes the full screen
 * Set the height of a sp element -> five of them should have the height of the screen
