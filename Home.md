@@ -6,7 +6,6 @@ Todo:
 * ~~Add Pj as 'Projektkurs'~~
 * When both vps are for the same day, take the newer one
 * When showing the vp for all markup yours
-* Show a network status (online - offline - bad connection)
 * Set a timeout for HTTP requests
 * Fix when changing grade it doesn't happen
 * ~~Show AGs in a sp style~~
@@ -34,3 +33,5 @@ Futur features:
 * Show notification for dates / Show notification with day summary
 * Reverse calculate everything (sp/vp for teachers, rooms)
 * Pinboard
+* Show a network status (online - offline - bad connection)
+* Recover sp from servere
