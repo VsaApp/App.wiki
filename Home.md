@@ -1,10 +1,20 @@
 Todo:
+* Add a loading screen for the documents
+* Delete free lessons at the end in the not changing mode
+* Make it possible to reselect choir
+* The height of a calendar cell is sometimes the full screen
+* Set the height of a sp element -> five of them should have the height of the screen
+* Add Pj as 'Projektkurs'
+* When both vps are for the same day, take the newer one
 * When showing the vp for all markup yours
 * Show a network status (online - offline - bad connection)
 * Set a timeout for HTTP requests
 * Fix when changing grade it doesn't happen
 * Show AGs in a sp style
 * Show documents in a folder (expand/collapse) style
+* Tandems should get notifications for French and Latin
+* Show events which are longer than one day one all days
+* Complete the website
 * ~~Show the current day on the calendar~~
 * ~~Lock subject changes~~
 * ~~Show a notification if the user got no vp~~
@@ -18,9 +28,6 @@ Todo:
 * ~~Sometimes you have to hit the arrow  three times to switch to the next lesson~~
 * ~~Fix Updating the time during the app is running (gray lessons)~~
 * ~~Save free lessons~~
-* Tandems should get notifications for French and Latin
-* Show events which are longer than one day one all days
-* Complete the website
 
 Futur features:
 * ~~Mute mobile phone during school~~
