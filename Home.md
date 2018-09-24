@@ -1,6 +1,4 @@
 Todo:
-* If the app cannont convert an array, show this the user and don't crash the application
-* Add a loading screen for the documents
 * Delete free lessons at the end in the not changing mode
 * Make it possible to reselect choir
 * The height of a calendar cell is sometimes the full screen
