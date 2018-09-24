@@ -9,7 +9,7 @@ Todo:
 * Show a network status (online - offline - bad connection)
 * Set a timeout for HTTP requests
 * Fix when changing grade it doesn't happen
-* Show AGs in a sp style
+* ~~Show AGs in a sp style~~
 * Show documents in a folder (expand/collapse) style
 * Tandems should get notifications for French and Latin
 * Show events which are longer than one day one all days
