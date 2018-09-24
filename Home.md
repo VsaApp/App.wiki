@@ -3,7 +3,7 @@ Todo:
 * Make it possible to reselect choir
 * The height of a calendar cell is sometimes the full screen
 * Set the height of a sp element -> five of them should have the height of the screen
-* Add Pj as 'Projektkurs'
+* ~~Add Pj as 'Projektkurs'~~
 * When both vps are for the same day, take the newer one
 * When showing the vp for all markup yours
 * Show a network status (online - offline - bad connection)
