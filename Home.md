@@ -1,4 +1,5 @@
 Todo:
+* Add subject "MI" (?)
 * ~~Delete free lessons at the end in the not changing mode~~
 * ~~Make it possible to reselect choir~~
 * The height of a calendar cell is sometimes the full screen
