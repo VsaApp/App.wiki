@@ -5,7 +5,7 @@ Todo:
 * The height of a calendar cell is sometimes the full screen
 * ~~Set the height of a sp element -> five of them should have the height of the screen~~
 * ~~Add Pj as 'Projektkurs'~~
-* When both vps are for the same day, take the newer one
+* ~~When both vps are for the same day, take the newer one~~
 * When showing the vp for all markup yours
 * Set a timeout for HTTP requests
 * Fix when changing grade it doesn't happen
