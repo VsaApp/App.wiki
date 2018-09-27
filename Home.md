@@ -1,5 +1,5 @@
 Todo:
-* When the app loading a holder a first time without network connection the app crashs
+* ~~When the app is loading a holder a first time without network connection the app crashes ~~
 * Add subject "MI" (?)
 * When showing the vp for all markup yours
 * The height of a calendar cell is sometimes the full screen
