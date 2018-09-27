@@ -1,4 +1,5 @@
 Todo:
+* Add room "M" (?)
 * Add subject "MI" (?)
 * When showing the vp for all markup yours
 * The height of a calendar cell is sometimes the full screen
