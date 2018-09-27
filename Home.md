@@ -7,11 +7,11 @@ Todo:
 * ~~Add Pj as 'Projektkurs'~~
 * ~~When both vps are for the same day, take the newer one~~
 * When showing the vp for all markup yours
-* Set a timeout for HTTP requests
-* Fix when changing grade it doesn't happen
+* ~~Set a timeout for HTTP requests~~
+* ~~Fix when changing grade it doesn't happen~~
 * ~~Show AGs in a sp style~~
 * Show documents in a folder (expand/collapse) style
-* Tandems should get notifications for French and Latin
+* ~~Tandems should get notifications for French and Latin~~
 * Show events which are longer than one day one all days
 * Complete the website
 * ~~Show the current day on the calendar~~
