@@ -36,4 +36,4 @@ Futur features:
 * Reverse calculate everything (sp/vp for teachers, rooms)
 * Pinboard
 * Show a network status (online - offline - bad connection)
-* Recover sp from servere
+* Recover sp from server
