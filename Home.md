@@ -1,7 +1,7 @@
 Todo:
 * Add room "M" (?)
 * Add subject "MI" (?)
-* When showing the vp for all markup yours
+* ~~When showing the vp for all markup yours~~
 * The height of a calendar cell is sometimes the full screen
 * Show documents in a folder (expand/collapse) style
 * Show events which are longer than one day one all days
