@@ -1,4 +1,5 @@
 Todo:
+* Sometimes the subjects are in the wrong order
 * Add room "M" (?)
 * Add subject "MI" (?)
 * The height of a calendar cell is sometimes the full screen
