@@ -1,13 +1,13 @@
 Todo:
 * Cafetoria sometimes shows nothing
 * Layouts get shrunk when keyboard is open
-* Subjectfilter in vp sometimes doesn't work
 * Sometimes the subjects are in the wrong order
 * Add room "M" (?)
 * Add subject "MI" (?)
 * The height of a calendar cell is sometimes the full screen
 * Show documents in a folder (expand/collapse) style
 * Complete the website
+* ~~Subjectfilter in vp sometimes doesn't work~~
 * ~~Show events which are longer than one day one all days~~
 * ~~When showing the vp for all markup yours~~
 * ~~When the app is loading a holder a first time without network connection the app crashes~~
