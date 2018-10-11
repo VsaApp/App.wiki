@@ -1,4 +1,5 @@
 Todo:
+* Do not allow to create a category with a name which already excist
 * Add button to get to the vp on the homepage
 * Not only check if the deveice has a network connection, chech if there is a connection to the server, too
 * The height of a calendar cell is sometimes the full screen
