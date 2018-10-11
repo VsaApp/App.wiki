@@ -1,11 +1,14 @@
 Todo:
+* Cafetoria sometimes shows nothing
+* Layouts get shrunk when keyboard is open
+* Subjectfilter in vp sometimes doesn't work
 * Sometimes the subjects are in the wrong order
 * Add room "M" (?)
 * Add subject "MI" (?)
 * The height of a calendar cell is sometimes the full screen
 * Show documents in a folder (expand/collapse) style
-* ~~Show events which are longer than one day one all days~~
 * Complete the website
+* ~~Show events which are longer than one day one all days~~
 * ~~When showing the vp for all markup yours~~
 * ~~When the app is loading a holder a first time without network connection the app crashes~~
 * ~~Delete free lessons at the end in the not changing mode~~
@@ -32,10 +35,10 @@ Todo:
 * ~~Save free lessons~~
 
 Futur features:
-* ~~Mute mobile phone during school~~
-* Add widgets vor vp and sp
+* Add widgets for vp and sp
 * Show notification for dates / Show notification with day summary
 * Reverse calculate everything (sp/vp for teachers, rooms)
 * Pinboard
 * Show a network status (online - offline - bad connection)
 * Recover sp from server
+* ~~Mute mobile phone during school~~
