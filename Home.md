@@ -1,8 +1,8 @@
 Todo:
-* Layouts get shrunk when keyboard is open
 * The height of a calendar cell is sometimes the full screen
 * Show documents in a folder (expand/collapse) style
 * Complete the website
+* ~~Layouts get shrunk when keyboard is open~~
 * ~~Add subject "MI" (?)~~
 * ~~Cafetoria sometimes shows nothing~~
 * ~~Sometimes the subjects are in the wrong order~~
