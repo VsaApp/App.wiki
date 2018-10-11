@@ -1,4 +1,6 @@
 Todo:
+* Add button to get to the vp on the homepage
+* Not only check if the deveice has a network connection, chech if there is a connection to the server, too
 * The height of a calendar cell is sometimes the full screen
 * Show documents in a folder (expand/collapse) style
 * Complete the website
