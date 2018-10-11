@@ -1,7 +1,7 @@
 Todo:
-* Do not allow to create a category with a name which already excist
+* Do not allow to create a category with a name which already exist
 * Add button to get to the vp on the homepage
-* Not only check if the deveice has a network connection, chech if there is a connection to the server, too
+* Not only check if the device has a network connection, check if there is a connection to the server, too
 * The height of a calendar cell is sometimes the full screen
 * Show documents in a folder (expand/collapse) style
 * Complete the website
