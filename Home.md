@@ -1,8 +1,8 @@
 Todo:
-* Not only check if the device has a network connection, check if there is a connection to the server, too
 * The height of a calendar cell is sometimes the full screen
 * Show documents in a folder (expand/collapse) style
 * Complete the website
+* ~~Not only check if the device has a network connection, check if there is a connection to the server, too~~
 * ~~Add button to get to the vp on the homepage~~
 * ~~Do not allow to create a category with a name which already exist~~
 * ~~Layouts get shrunk when keyboard is open~~
